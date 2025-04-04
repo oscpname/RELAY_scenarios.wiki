@@ -1,7 +1,7 @@
 Welcome to the RELAY_scenarios wiki!
 
 THEORY
-AD mindmap: https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg
+AD mindmap: https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg \
 https://en.hackndo.com/ntlm-relay/
 
 Tools:
