@@ -4,6 +4,7 @@ AD mindmap: https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_da
 
 Tools:
 * https://github.com/decoder-it/KrbRelayEx-RPC
+* https://github.com/dirkjanm/krbrelayx
 
 Scenarios
 * SMB downgrade to WEBDAV and then relay
