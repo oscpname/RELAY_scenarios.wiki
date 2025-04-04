@@ -13,6 +13,11 @@ sudo python3 toolkit.py --auto -i eth0 -dc 192.168.1.10 -d corp.local
 tail -f /usr/share/responder/logs/SMB-NTLMv2-SSP-192.168.1.10.txt
 ```
 
+Under the hood:
+```bash
+
+```
+
 
 Commands:
 
