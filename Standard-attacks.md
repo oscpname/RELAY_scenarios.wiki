@@ -15,6 +15,7 @@ tail -f /usr/share/responder/logs/SMB-NTLMv2-SSP-192.168.1.10.txt
 
 
 Commands:
+
 Auto mode
 ```bash
 # Full automatic testing
