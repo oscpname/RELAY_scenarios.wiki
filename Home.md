@@ -30,6 +30,7 @@ SCENARIOS
 * 2025: Standard relay with auto execution
 
 TYPICAL STEPS
+
 Initial Reconnaissance
 
 - Detects broadcast protocols (LLMNR/NBT-NS/mDNS)
