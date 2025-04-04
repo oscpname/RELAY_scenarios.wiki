@@ -8,4 +8,5 @@ Tools:
 * https://github.com/nullenc0de/relaytoolkit
 
 Scenarios
-* SMB downgrade to WEBDAV and then relay
+* 2025: SMB downgrade to WEBDAV and then relay
+* 2025: Standard relay with auto execution
