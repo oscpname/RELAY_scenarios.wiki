@@ -10,3 +10,43 @@ Tools:
 Scenarios
 * 2025: SMB downgrade to WEBDAV and then relay
 * 2025: Standard relay with auto execution
+
+Initial Reconnaissance
+
+- Detects broadcast protocols (LLMNR/NBT-NS/mDNS)
+- Identifies systems with SMB signing disabled
+- Discovers potential ADCS endpoints
+- Maps attack surface
+
+Active Collection
+
+- Broadcast protocol poisoning
+- DHCP WPAD injection
+- Multiple coercion file deployment
+- IPv6 DNS takeover
+
+Relay Attacks
+
+- SMB relay with SOCKS proxy
+- LDAPS relay with computer account creation
+- ADCS certificate theft
+- Shadow Credentials attacks
+
+Individual Techniques
+Protocol Poisoning
+
+- LLMNR/NBT-NS/mDNS responses
+- WPAD injection
+- IPv6 DNS takeover
+- Coercion Files
+
+WebDAV search connectors
+- SCF files
+- URL shortcuts
+- Print notifications
+- Relay Capabilities
+
+SMB relay
+- LDAPS relay
+- ADCS relay
+- SOCKS proxy support
