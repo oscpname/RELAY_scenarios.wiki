@@ -1,7 +1,10 @@
 MANUAL: https://www.synacktiv.com/publications/taking-the-relaying-capabilities-of-multicast-poisoning-to-the-next-level-tricking.html
 
 Tools:
-* 
+* responder 
+* impacket-smbserver
+* ntlmrelayx.py
+* krbrelayx
 
 Requirements:
 * Running a dir command targeting a non-existing SMB share in Windows cmd.
