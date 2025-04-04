@@ -33,20 +33,23 @@ Relay Attacks
 - Shadow Credentials attacks
 
 Individual Techniques
+
 Protocol Poisoning
 
 - LLMNR/NBT-NS/mDNS responses
 - WPAD injection
 - IPv6 DNS takeover
-- Coercion Files
 
-WebDAV search connectors
+Coercion Files
+
+- WebDAV search connectors
 - SCF files
 - URL shortcuts
 - Print notifications
-- Relay Capabilities
 
-SMB relay
+Relay Capabilities
+
+- SMB relay
 - LDAPS relay
 - ADCS relay
 - SOCKS proxy support
