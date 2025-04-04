@@ -11,9 +11,13 @@ Scenarios
 * 2025: SMB downgrade to WEBDAV and then relay
 * 2025: Standard relay with auto execution
 
-Check SMB notsigned hosts for relay:
+
 ```bash
+# Check SMB notsigned hosts for relay:
 netexec smb 192.168.1.0/24 --gen-relay-list targets.txt
+
+# start responder
+responder -I <interface> -wrf
 ```
 
 
