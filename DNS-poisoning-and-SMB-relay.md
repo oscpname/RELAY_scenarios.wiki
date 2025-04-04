@@ -6,9 +6,9 @@ Tools:
 * ntlmrelayx
 
 IPs
-Attacker 172.16.5.150
-Gateway 172.16.5.1
-Domain Controller 172.16.5.10
+Attacker 172.16.5.150 \
+Gateway 172.16.5.1 \
+Domain Controller 172.16.5.10 \
 Some client host 172.16.5.30
 
 1. set up bettercap for ARP/DNS spoofing
