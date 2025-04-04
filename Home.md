@@ -11,6 +11,13 @@ Scenarios
 * 2025: SMB downgrade to WEBDAV and then relay
 * 2025: Standard relay with auto execution
 
+Check SMB notsigned hosts for relay:
+```bash
+netexec smb 192.168.1.0/24 --gen-relay-list targets.txt
+```
+
+
+
 Initial Reconnaissance
 
 - Detects broadcast protocols (LLMNR/NBT-NS/mDNS)
