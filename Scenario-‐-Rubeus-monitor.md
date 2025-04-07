@@ -1,6 +1,6 @@
-Tools:
-Rubeus
-Petitpotam
+Tools: 
+* Rubeus
+* Petitpotam
 
 ```bash
 # on the ca02.domain.local - which is listener
