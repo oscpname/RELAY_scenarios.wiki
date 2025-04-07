@@ -31,6 +31,7 @@ SCENARIOS
 * 2025: SMB downgrade to WEBDAV and then relay
 * 2025: Standard relay with auto execution
 * 2019: DNS poisoning and SMB relay
+* 2019: Rubeus monitor
 
 TYPICAL STEPS
 
