@@ -33,6 +33,7 @@ SCENARIOS
 * 2025: SMB downgrade to WEBDAV and then relay
 * 2025: spoof DNS with unsecure update and relay with KrbRelatex-RPC
 * 2025: Standard relay with auto execution
+* 2024: DNS poison and KrbRelay-SMBServer
 * 2019: DNS poisoning and SMB relay
 * 2019: Rubeus monitor
 * NO USER, but have IPv6 > krbrelayx + mitm6
