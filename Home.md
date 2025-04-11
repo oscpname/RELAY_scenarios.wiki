@@ -3,7 +3,7 @@ Welcome to the RELAY_scenarios wiki!
 THEORY \
 AD mindmap: https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg \
 https://en.hackndo.com/ntlm-relay/ 
-Potato: https://www.r-tec.net/r-tec-blog-windows-is-and-always-will-be-a-potatoland.html
+Potato: https://www.r-tec.net/r-tec-blog-windows-is-and-always-will-be-a-potatoland.html \ 
 Kerberos: https://github.com/CICADA8-Research/Penetration/blob/main/KrbRelay%20MindMap/KrbRelay.drawio.png 
 
 Tools:
