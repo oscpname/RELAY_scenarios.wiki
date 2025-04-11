@@ -35,6 +35,10 @@ SCENARIOS
 * 2025: Standard relay with auto execution
 * 2019: DNS poisoning and SMB relay
 * 2019: Rubeus monitor
+* NO USER, but have IPv6 > krbrelayx + mitm6
+* NO USER, but LLMNR > krbrelayx + responder OR krbrelayx + pretender
+* NO USER, but DNS update possible\insecure > krbjack + adddns + KrbRelay-SMBServer
+* NO USER, just MITM > KrbRelayEx
 
 TYPICAL STEPS
 
