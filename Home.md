@@ -6,6 +6,11 @@ NTLML: https://en.hackndo.com/ntlm-relay/ \
 Potato: https://www.r-tec.net/r-tec-blog-windows-is-and-always-will-be-a-potatoland.html \
 Kerberos: https://github.com/CICADA8-Research/Penetration/blob/main/KrbRelay%20MindMap/KrbRelay.drawio.png 
 
+other links:
+2021 - petitpotam classic: https://www.truesec.com/hub/blog/from-stranger-to-da-using-petitpotam-to-ntlm-relay-to-active-directory
+2022 - several scenarios: https://www.lrqa.com/en/cyber-labs/network-relaying-abuse-windows-domain/
+
+
 Tools:
 * https://github.com/decoder-it/KrbRelayEx-RPC
 * https://github.com/dirkjanm/krbrelayx
@@ -85,3 +90,4 @@ Relay Capabilities
 - LDAPS relay
 - ADCS relay
 - SOCKS proxy support
+
